@@ -4,7 +4,7 @@ Welcome to the Pictures wiki! Here you should be able to find all of the picture
 ![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2149.JPG?raw=true)
 ![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2151.JPG?raw=true)
 ![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2152.JPG?raw=true)
-![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2153.JPG)
+![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2153.JPG?raw=true)
 ![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2154.JPG?raw=true)
 ![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2155.JPG?raw=true)
 ![](https://github.com/andrewalferman/Pictures/blob/master/IMG_2156.JPG?raw=true)
